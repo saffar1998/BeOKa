@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nama Aplikasi</title>
+  <link rel="icon" href="Link URL Icon" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #eee;
+      overflow: hidden; /* Mencegah scroll ganda */
+    }
+
+    .iframe-container {
+      width: 100%;
+      height: 100dvh; /* Menggunakan dvh agar pas di mobile browser */
+      overflow: hidden;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="iframe-container">
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbxLNXImM6HvBroWLQLCiOBt_zVewWVzAFvs4QSq89_C1Tl56eCXa5xI7vtPpN-Twl7D1w/exec"
+      title="Nama Aplikasi"
+      allow="fullscreen; camera; microphone; geolocation"
+      allowfullscreen>
+    </iframe>
+  </div>
+</body>
+</html>
